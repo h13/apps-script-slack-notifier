@@ -73,7 +73,6 @@ Apps Script エディタで `setupTrigger` を選択して ▶ 実行。初回�
 | `pnpm run test -- --watch` | Jest ウォッチモード                      |
 | `pnpm run build`           | TypeScript をバンドルして `dist/` に出力 |
 | `pnpm run deploy`          | check → build → dev 環境へ clasp push    |
-| `pnpm run deploy:prod`     | check → build → 本番環境へ clasp push    |
 
 ## プロジェクト構成
 

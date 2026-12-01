@@ -66,14 +66,13 @@ Run `setupTrigger` in the Apps Script editor (▶). First run requires `script.s
 
 ## Development Commands
 
-| Command                    | Description                              |
-| -------------------------- | ---------------------------------------- |
-| `pnpm run check`           | lint + typecheck + test (all checks)     |
-| `pnpm run test`            | Jest with coverage                       |
-| `pnpm run test -- --watch` | Jest watch mode                          |
-| `pnpm run build`           | Bundle TypeScript and output to `dist/`  |
-| `pnpm run deploy`          | check → build → clasp push to dev        |
-| `pnpm run deploy:prod`     | check → build → clasp push to production |
+| Command                    | Description                             |
+| -------------------------- | --------------------------------------- |
+| `pnpm run check`           | lint + typecheck + test (all checks)    |
+| `pnpm run test`            | Jest with coverage                      |
+| `pnpm run test -- --watch` | Jest watch mode                         |
+| `pnpm run build`           | Bundle TypeScript and output to `dist/` |
+| `pnpm run deploy`          | check → build → clasp push to dev       |
 
 ## Project Structure
 
